@@ -13,7 +13,7 @@ jobs:
           fetch-depth: 0
 
       - name: Check DCO sign-off
-        uses: christophebedard/dco-check@ec8bfc43106afe98b323ace9133650df10497e12 # v0.5.1
+        uses: christophebedard/dco-check@ce494b79603fa6a2d61ce759a6fe051a67219c1c # v0.6.0
         with:
           args: --verbose --exclude-pattern dependabot
         env:
